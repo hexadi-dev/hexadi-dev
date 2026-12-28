@@ -3,7 +3,7 @@
   <img alt="Hex. Android and cyber security." src="assets/banner-light.png" width="100%">
 </picture>
 
-I fix bugs in open-source Android and security projects. I look for problems people have already reported, fix them, and test the result before I send it in.
+I fix bugs in open-source Android and security projects. Some are already reported and some I find in the code. I test each fix before I send it in.
 
 ### Merged work
 
@@ -15,6 +15,11 @@ I fix bugs in open-source Android and security projects. I look for problems peo
 **[PatchScope](https://github.com/brunnojob/patchscope)**, a security checker for code changes
 
 - [#123](https://github.com/brunnojob/patchscope/pull/123): it now warns when an app is left in debug mode or allows unencrypted connections
+
+### In review
+
+- [MVT #1079](https://github.com/mvt-project/mvt/pull/1079): the phone spyware checker keeps checking when a device reports an invalid patch date
+- [mitmproxy #8767](https://github.com/mitmproxy/mitmproxy/pull/8767): exporting captured traffic to a web page no longer stops on some flows
 
 ### Get in touch
 
