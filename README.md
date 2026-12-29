@@ -18,6 +18,7 @@ I fix bugs in open-source Android and security projects. Some are already report
 
 ### In review
 
+- [MobSF #2820](https://github.com/MobSF/Mobile-Security-Framework-MobSF/pull/2820): the app scanner checks text inside Android apps even when `aapt2` is missing
 - [MVT #1079](https://github.com/mvt-project/mvt/pull/1079): the phone spyware checker keeps checking when a device reports an invalid patch date
 - [mitmproxy #8767](https://github.com/mitmproxy/mitmproxy/pull/8767): exporting captured traffic to a web page no longer stops on some flows
 
