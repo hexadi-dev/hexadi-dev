@@ -18,6 +18,7 @@ I fix bugs in open-source Android and security projects. Some are already report
 
 ### In review
 
+- [Apktool #4283](https://github.com/iBotPeaches/Apktool/pull/4283): the Android app decoder no longer stops on some texts that contain emoji
 - [MobSF #2825](https://github.com/MobSF/Mobile-Security-Framework-MobSF/pull/2825): the app scanner recognises many more ad and tracking services by their web address
 - [MobSF #2820](https://github.com/MobSF/Mobile-Security-Framework-MobSF/pull/2820): the app scanner checks text inside Android apps even when `aapt2` is missing
 - [MVT #1079](https://github.com/mvt-project/mvt/pull/1079): the phone spyware checker keeps checking when a device reports an invalid patch date
